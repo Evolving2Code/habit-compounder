@@ -2,4 +2,4 @@
 2:I[7121,[],""]
 3:I[4581,[],""]
 :HL["/habit-compounder/_next/static/css/dda014a7987744a4.css","style"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/habit-compounder/_next/static/css/dda014a7987744a4.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_732e7d __variable_643d36 h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"pO_4r76R4cYYVi94MDz56"}
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/habit-compounder/_next/static/css/dda014a7987744a4.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"__variable_732e7d __variable_643d36 h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"kWWGLZ_YUnAGgxvMDM9S5"}
