@@ -6,8 +6,7 @@ const repoName = 'habit-compounder';
 
 const nextConfig: NextConfig = {
   output: 'export',
-  assetPrefix: isProd ? `/${repoName}/` : '',
-  basePath: isProd ? `/${repoName}/` : '',
+  basePath: isProd ? `/${repoName}` : '',
   images: {
     unoptimized: true,
   },
